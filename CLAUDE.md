@@ -4,7 +4,7 @@
 **Vinyl Vault** – A web application for vinyl record collectors to catalog and search their personal record collection (artists, albums, release years, pressings, condition, and full tracklists). Built so anyone can manage their collection directly in the browser, export/import backups as JSON, and optionally fetch album metadata from external music APIs.
 
 ## Tech Stack
-- **Framework:** .NET 8 / C# – Blazor WebAssembly (Standalone SPA)
+- **Framework:** .NET 9 / C# – Blazor WebAssembly (Standalone SPA)
 - **UI & Styling:** HTML5, CSS3, Bootstrap (or Razor component-scoped CSS)
 - **Storage:** Browser `LocalStorage` (via `Blazored.LocalStorage` or JS interop) + JSON import/export
 - **External Integration (Phase 2):** MusicBrainz public REST API for automatic tracklist lookup
